@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  /* The Ledger — ink, paper, brass, teal */
+  --ink: #10192b;
+  --ink-soft: #4b5768;
+  --paper: #fafaf8;
+  --paper-dim: #eef0ea;
+  --brass: #c6862b;
+  --brass-deep: #9c6a1f;
+  --teal: #2f7a72;
+  --line: rgba(16, 25, 43, 0.14);
+  --line-on-ink: rgba(250, 250, 248, 0.18);
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-paper: var(--paper);
+  --color-paper-dim: var(--paper-dim);
+  --color-brass: var(--brass);
+  --color-brass-deep: var(--brass-deep);
+  --color-teal: var(--teal);
+  --color-line: var(--line);
+  --color-line-on-ink: var(--line-on-ink);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-data: var(--font-data);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background:
+    radial-gradient(900px 600px at 0% -10%, rgba(198, 134, 43, 0.16), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgba(47, 122, 114, 0.12), transparent 55%),
+    linear-gradient(180deg, #fcfbf7 0%, #f6efe7 100%);
+  background-attachment: fixed;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(16, 25, 43, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16, 25, 43, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), transparent 80%);
+  opacity: 0.35;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-data {
+  font-family: var(--font-data);
+  font-variant-numeric: tabular-nums;
+}
+
+::selection {
+  background: var(--brass);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brass);
+  outline-offset: 2px;
+}
