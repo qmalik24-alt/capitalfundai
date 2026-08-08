@@ -6,10 +6,10 @@ export default function Industries() {
       <div className="mx-auto max-w-6xl px-6 py-20 sm:py-28">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="font-data text-xs uppercase tracking-[0.2em] text-teal">
+            <p className="font-data text-xs font-semibold uppercase tracking-[0.2em] text-orange">
               Industries served
             </p>
-            <h2 className="mt-3 font-display text-3xl font-semibold text-ink sm:text-4xl">
+            <h2 className="mt-3 font-display text-3xl font-bold text-ink sm:text-4xl">
               We fund {industries.length}+ kinds of businesses
             </h2>
           </div>

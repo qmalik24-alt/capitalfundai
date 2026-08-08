@@ -4,10 +4,10 @@ export default function Testimonials() {
   return (
     <section id="testimonials" className="border-b border-line/80 bg-transparent">
       <div className="mx-auto max-w-6xl px-6 py-20 sm:py-28">
-        <p className="font-data text-xs uppercase tracking-[0.2em] text-teal">
+        <p className="font-data text-xs font-semibold uppercase tracking-[0.2em] text-orange">
           Client feedback
         </p>
-        <h2 className="mt-3 max-w-xl font-display text-3xl font-semibold text-ink sm:text-4xl">
+        <h2 className="mt-3 max-w-xl font-display text-3xl font-bold text-ink sm:text-4xl">
           Real businesses. Real funding decisions.
         </h2>
 

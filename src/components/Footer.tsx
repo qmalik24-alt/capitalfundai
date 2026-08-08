@@ -6,8 +6,8 @@ export default function Footer() {
       <div className="mx-auto max-w-6xl px-6 py-16">
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-[1.2fr_1fr_1fr]">
           <div>
-            <p className="font-display text-xl font-semibold text-paper">
-              Capitalfund<span className="text-brass">AI</span>
+            <p className="font-display text-xl font-bold text-paper">
+              Capitalfund<span className="text-orange">AI</span>
             </p>
             <p className="mt-4 max-w-xs text-sm leading-7">
               Business lending built by entrepreneurs, underwritten with
@@ -56,9 +56,6 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col gap-4 border-t border-line-on-ink pt-8 text-xs text-paper/50 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} CapitalfundAI. All rights reserved.</p>
-          <p>
-            Placeholder contact details and figures — replace before launch.
-          </p>
         </div>
       </div>
     </footer>

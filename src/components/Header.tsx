@@ -14,7 +14,7 @@ export default function Header() {
           href="#"
           className="rounded-full border border-line bg-white/80 px-3 py-2 font-display text-xl font-semibold tracking-tight text-ink shadow-sm"
         >
-          Capitalfund<span className="text-brass">AI</span>
+          Capitalfund<span className="text-orange">AI</span>
         </Link>
 
         <nav className="hidden items-center gap-8 lg:flex">
@@ -38,7 +38,7 @@ export default function Header() {
           </a>
           <a
             href="#apply"
-            className="rounded-full border border-ink bg-ink px-4 py-2 text-sm font-medium text-paper transition-all duration-200 hover:-translate-y-0.5 hover:bg-brass hover:border-brass hover:text-ink"
+            className="rounded-full border border-orange bg-orange px-4 py-2 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-orange-deep hover:border-orange-deep"
           >
             Apply Now
           </a>

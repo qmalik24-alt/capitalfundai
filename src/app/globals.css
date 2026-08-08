@@ -1,15 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  /* The Ledger — ink, paper, brass, teal */
-  --ink: #10192b;
+  /* Navy + orange — inspired by Credibly's fintech palette */
+  --ink: #101828;
   --ink-soft: #4b5768;
   --paper: #fafaf8;
-  --paper-dim: #eef0ea;
-  --brass: #c6862b;
-  --brass-deep: #9c6a1f;
-  --teal: #2f7a72;
-  --line: rgba(16, 25, 43, 0.14);
+  --paper-dim: #f2f3f5;
+  --orange: #ff5a1f;
+  --orange-deep: #e2470f;
+  --line: rgba(16, 24, 40, 0.12);
   --line-on-ink: rgba(250, 250, 248, 0.18);
 }
 
@@ -18,9 +17,8 @@
   --color-ink-soft: var(--ink-soft);
   --color-paper: var(--paper);
   --color-paper-dim: var(--paper-dim);
-  --color-brass: var(--brass);
-  --color-brass-deep: var(--brass-deep);
-  --color-teal: var(--teal);
+  --color-orange: var(--orange);
+  --color-orange-deep: var(--orange-deep);
   --color-line: var(--line);
   --color-line-on-ink: var(--line-on-ink);
 
@@ -36,23 +34,10 @@ html {
 body {
   font-family: var(--font-body);
   background:
-    radial-gradient(900px 600px at 0% -10%, rgba(198, 134, 43, 0.16), transparent 60%),
-    radial-gradient(800px 500px at 100% 0%, rgba(47, 122, 114, 0.12), transparent 55%),
-    linear-gradient(180deg, #fcfbf7 0%, #f6efe7 100%);
+    radial-gradient(1000px 560px at 10% -10%, rgba(16, 24, 40, 0.05), transparent 60%),
+    radial-gradient(800px 500px at 100% 0%, rgba(255, 90, 31, 0.08), transparent 55%),
+    #ffffff;
   background-attachment: fixed;
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image:
-    linear-gradient(rgba(16, 25, 43, 0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(16, 25, 43, 0.03) 1px, transparent 1px);
-  background-size: 72px 72px;
-  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), transparent 80%);
-  opacity: 0.35;
 }
 
 h1,
@@ -60,6 +45,7 @@ h2,
 h3,
 .font-display {
   font-family: var(--font-display);
+  font-weight: 700;
   text-wrap: balance;
 }
 
@@ -69,11 +55,11 @@ h3,
 }
 
 ::selection {
-  background: var(--brass);
-  color: var(--ink);
+  background: var(--orange);
+  color: #ffffff;
 }
 
 :focus-visible {
-  outline: 2px solid var(--brass);
+  outline: 2px solid var(--orange);
   outline-offset: 2px;
 }

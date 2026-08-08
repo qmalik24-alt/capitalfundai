@@ -11,10 +11,10 @@ export default function About() {
     <section id="about" className="border-b border-line/80 bg-transparent">
       <div className="mx-auto grid max-w-6xl grid-cols-1 gap-12 px-6 py-20 sm:py-28 lg:grid-cols-[1.1fr_0.9fr] lg:gap-20">
         <div className="rounded-[2rem] border border-line bg-white/80 p-8 shadow-[0_12px_35px_rgba(16,25,43,0.06)] sm:p-10">
-          <p className="font-data text-xs uppercase tracking-[0.2em] text-teal">
+          <p className="font-data text-xs font-semibold uppercase tracking-[0.2em] text-orange">
             How we&apos;re different
           </p>
-          <h2 className="mt-3 font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">
+          <h2 className="mt-3 font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">
             Built by an underwriting model that actually reads your business.
           </h2>
           <div className="mt-6 space-y-5 text-sm leading-8 text-ink-soft">
