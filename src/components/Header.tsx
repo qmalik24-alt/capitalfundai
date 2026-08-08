@@ -36,12 +36,12 @@ export default function Header() {
           >
             {contact.phoneDisplay}
           </a>
-          <a
-            href="#apply"
+          <Link
+            href="/apply"
             className="rounded-full border border-orange bg-orange px-4 py-2 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-orange-deep hover:border-orange-deep"
           >
             Apply Now
-          </a>
+          </Link>
           <button
             type="button"
             onClick={() => setOpen((v) => !v)}

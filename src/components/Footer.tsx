@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { contact, nav } from "@/lib/content";
 
 export default function Footer() {
@@ -20,6 +21,11 @@ export default function Footer() {
               Site
             </p>
             <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link href="/apply" className="transition-colors hover:text-paper">
+                  Apply Now
+                </Link>
+              </li>
               {nav.map((item) => (
                 <li key={item.href}>
                   <a href={item.href} className="transition-colors hover:text-paper">

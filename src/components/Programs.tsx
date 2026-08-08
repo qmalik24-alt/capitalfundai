@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { programs } from "@/lib/content";
 import { programIcons, ArrowRight } from "./icons";
 
@@ -41,13 +42,13 @@ export default function Programs() {
                 <p className="font-data whitespace-nowrap text-sm text-ink-soft">
                   {program.range}
                 </p>
-                <a
-                  href="#apply"
+                <Link
+                  href={`/apply?program=${encodeURIComponent(program.name)}`}
                   className="inline-flex items-center gap-1.5 text-sm font-medium text-ink transition-colors group-hover:text-orange"
                 >
                   Learn more
                   <ArrowRight className="h-3.5 w-3.5" />
-                </a>
+                </Link>
               </div>
             );
           })}

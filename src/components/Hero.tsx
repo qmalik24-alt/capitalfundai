@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { stats } from "@/lib/content";
 import { ArrowRight } from "./icons";
 
@@ -18,13 +19,13 @@ export default function Hero() {
         </p>
 
         <div className="mt-9 flex flex-wrap items-center gap-4">
-          <a
-            href="#apply"
+          <Link
+            href="/apply"
             className="group inline-flex items-center gap-2 rounded-full border border-orange bg-orange px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-orange-deep hover:border-orange-deep"
           >
             Get Pre-Qualified
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
-          </a>
+          </Link>
           <a
             href="#process"
             className="inline-flex items-center gap-2 rounded-full border border-line bg-white/70 px-6 py-3 text-sm font-medium text-ink transition-all duration-200 hover:-translate-y-0.5 hover:border-ink"

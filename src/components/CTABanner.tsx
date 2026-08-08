@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { contact } from "@/lib/content";
 
 export default function CTABanner() {
@@ -21,12 +22,12 @@ export default function CTABanner() {
             .
           </p>
         </div>
-        <a
-          href={`mailto:${contact.email}`}
+        <Link
+          href="/apply"
           className="inline-flex shrink-0 items-center gap-2 rounded-full border border-ink bg-ink px-7 py-3.5 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-white hover:text-ink hover:border-white"
         >
           Apply Now
-        </a>
+        </Link>
       </div>
     </section>
   );

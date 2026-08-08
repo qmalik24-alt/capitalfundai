@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { whyUs } from "@/lib/content";
 import { CheckMark } from "./icons";
 
@@ -18,12 +19,12 @@ export default function WhyUs() {
             reads your business&apos;s real performance — not just a credit
             score.
           </p>
-          <a
-            href="#apply"
+          <Link
+            href="/apply"
             className="mt-8 inline-flex items-center gap-2 rounded-full border border-orange bg-orange px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:-translate-y-0.5 hover:bg-orange-deep hover:border-orange-deep"
           >
             Get Pre-Qualified
-          </a>
+          </Link>
         </div>
 
         <ul className="flex flex-col gap-3 rounded-[2rem] border border-white/10 bg-white/5 p-3 backdrop-blur-sm">
